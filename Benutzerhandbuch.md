@@ -4,12 +4,12 @@
 1.1 [Lokalisierung](#lokalisierung)
 2. Schwellenwertelement    
 2.1 [Lektionen](#schwellenwertlektionen)    
-2.2 Übungen    
-2.3 Extras
+2.2 [Übungen](#schwellenwertübungen)    
+2.3 [Extras](#schwellenwertextras)
 3. Single Layer Perzeptron    
-3.1 [Lektionen](#SLPlektionen)    
-3.2 Übungen    
-3.3 Extras
+3.1 [Lektionen](#slplektionen)    
+3.2 [Übungen](#slpübungen)    
+3.3 [Extras](#slpextras)
 4. Multi Layer Perzeptron    
 4.1 [Lektionen](#MLPlektionen)    
 4.2 Übungen    
@@ -31,7 +31,15 @@ ghfghfghjdf
 
 #schwellenwertlektionen
 
-#SLPlektionen
+#schwellenwertübung
+
+#schwellenwertextras
+
+#slplektionen
+
+#slpübungen
+
+#slpextras
 
 #MLPlektionen
 
