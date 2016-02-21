@@ -27,9 +27,16 @@
 
 #lokalisierung
 
-ghfghfghjdf
+Innerhalb der Menuleiste haben sie, zum jetzigen Zeitpunkt, die Möglichkeit zwischen der deutschen und englischen Sprache zu wählen.
 
 #schwellenwertlektionen
+
+* Schwellenwert    
+enthält grundlegende Definitionen, sowie geschichtliche Hinweise
+* Beispielfunktionen     
+zeigt exemplarische Funktionen und ihre In- und Outputs
+*Training     
+im Trainingsbereich wird erklärt was der Fehler einer Funktion ist und wie er zum Trainieren einer beliebigen Fkt. bzw. Schwellwertelementes genutzt werden kann
 
 #schwellenwertübung
 
