@@ -3,7 +3,7 @@
 1. Hauptmenü    
 1.1 [Lokalisierung](#lokalisierung)
 2. Schwellenwertelement    
-2.1 [Lektionen](#Schwellenwertlektionen)    
+2.1 [Lektionen](#schwellenwertlektionen)    
 2.2 Übungen    
 2.3 Extras
 3. Single Layer Perzeptron    
@@ -29,7 +29,7 @@
 
 ghfghfghjdf
 
-#Schwellenwertlektionen
+#schwellenwertlektionen
 
 #SLPlektionen
 
