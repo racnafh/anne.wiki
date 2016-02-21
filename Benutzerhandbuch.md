@@ -1,7 +1,7 @@
 # Benutzerhandbuch
 
 1. Hauptmenü    
-1.1  [[Lokalisierung|lokalisierung-ref]]
+1.1  [Lokalisierung](#lokalisierung-ref)
 2. Schwellenwertelement    
 2.1 Lektionen    
 2.2 Übungen    
