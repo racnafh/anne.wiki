@@ -24,5 +24,5 @@
 7. Lernende Vektorquantisierung   
 7.1 Lektionen    
 7.2 Übungen
----
-lokalisierung-ref
+---    
+#lokalisierung-ref
