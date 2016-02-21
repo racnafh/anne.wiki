@@ -1,7 +1,7 @@
 # Benutzerhandbuch
 
 1. Hauptmenü    
-1.1  [Lokalisierung](#lokalisierung-ref)
+1.1  [Lokalisierung](#lokalisierung)
 2. Schwellenwertelement    
 2.1 Lektionen    
 2.2 Übungen    
@@ -23,6 +23,10 @@
 6.3 Extras
 7. Lernende Vektorquantisierung   
 7.1 Lektionen    
-7.2 Übungen    
----    
-#lokalisierung-ref
+7.2 Übungen
+
+
+
+#lokalisierung
+
+ghfghfghjdf
