@@ -23,6 +23,6 @@
 6.3 Extras
 7. Lernende Vektorquantisierung   
 7.1 Lektionen    
-7.2 Übungen
+7.2 Übungen    
 ---    
 #lokalisierung-ref
