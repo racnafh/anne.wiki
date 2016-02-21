@@ -35,12 +35,20 @@ Innerhalb der Menuleiste haben sie, zum jetzigen Zeitpunkt, die Möglichkeit zwi
 enthält grundlegende Definitionen, sowie geschichtliche Hinweise
 * Beispielfunktionen     
 zeigt exemplarische Funktionen und ihre In- und Outputs
-*Training     
+* Training    
 im Trainingsbereich wird erklärt was der Fehler einer Funktion ist und wie er zum Trainieren einer beliebigen Fkt. bzw. Schwellwertelementes genutzt werden kann
 
 #schwellenwertübung
 
+* AND    
+in dieser Übung soll eine UND-Funktion mittels eingabe von Trainingsdaten geschaffen werden
+* OR    
+in dieser Übung soll eine ODER-Funktion mittels eingabe von Trainingsdaten geschaffen werden
+
 #schwellenwertextras
+
+* Lineare Separierbarkeit    
+in diesem ABschnitt wird dargestellt wie Daten klassifiziert bzw. durch Hyperebenen separiert werden können und welche Auswirkungen dies auf die Möglichkeiten eines Schwellwertelementes hat
 
 #slplektionen
 
