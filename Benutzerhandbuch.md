@@ -10,32 +10,34 @@
 3. Single Layer Perzeptron    
 3.1 [Lektionen](#slplektionen)    
 3.2 [Übungen](#slpübungen)    
-3.3 [Extras](#slpextras)
+3.3 [Extras](#slpextras)    
 4. Multi Layer Perzeptron    
-4.1 [Lektionen](#MLPlektionen)    
-4.2 Übungen    
-4.3 Extras
+4.1 [Lektionen](#mlplektionen)    
+4.2 [Übungen](#mlpübungen)    
+4.3 [Extras](#mlpextras)    
 5. Radiale Basisfunktions Netze    
-5.1 [Lektionen](#RBFlektionen)     
-5.2 Übungen
+5.1 [Lektionen](#rbflektionen)     
+5.2 [Übungen](#rbfübungen)    
 6. Selbstorganiesierende Karten    
-6.1 [Lektionen](#SOMlektionen)    
-6.2 Übungen    
-6.3 Extras
+6.1 [Lektionen](#somlektionen)    
+6.2 [Übungen](#somübungen)    
+6.3 [Extras](#somextras)    
 7. Lernende Vektorquantisierung   
-7.1 [Lektionen](#LVQlektionen)    
-7.2 Übungen
+7.1 [Lektionen](#lvqlektionen)    
+7.2 [Übungen](#lvqübungen)    
 
-#menüsteuerung
+#Menüsteuerung
 
-![Hauptansicht](https://drive.google.com/file/d/0B-471Bl0w26WdEQ0cXZvQlUtTFU/view?usp=sharing)
-Das Hauptmenü ist gegliedert in die einzelnen Themenbereiche, aus denen wiederum ein Untermenü ausgewählt werden kann
+![Hauptansicht](http://racna.lima-city.de/Bilder/MainWindow.PNG)
+Das Hauptmenü ist gegliedert in die einzelnen Themenbereiche, aus denen wiederum das gewünschte Untermenü ausgewählt werden kann. Dabei erfolgt die Aufteilung in Lektionen, Übungen und Extras.
 
-#lokalisierung
+Die Lektionen sollen grundlegendes Wissen zum ausgewählten Themenkomplex vermitteln, während in der Übung die praktische Anwendung zum Zuge kommt. Im Extra-Bereich werden wichtige artverwandte Themen dargestellt.
+
+#Lokalisierung
 
 Innerhalb der Menuleiste haben sie, zum jetzigen Zeitpunkt, die Möglichkeit zwischen der deutschen und englischen Sprache zu wählen.
 
-#schwellenwertlektionen
+#Schwellenwertlektionen
 
 * Schwellenwert    
 enthält grundlegende Definitionen, sowie geschichtliche Hinweise
@@ -44,28 +46,73 @@ zeigt exemplarische Funktionen und ihre In- und Outputs
 * Training    
 im Trainingsbereich wird erklärt was der Fehler einer Funktion ist und wie er zum Trainieren einer beliebigen Fkt. bzw. Schwellwertelementes genutzt werden kann
 
-#schwellenwertübung
+#Schwellenwertübungen
 
 * AND    
 in dieser Übung soll eine UND-Funktion mittels eingabe von Trainingsdaten geschaffen werden
 * OR    
 in dieser Übung soll eine ODER-Funktion mittels eingabe von Trainingsdaten geschaffen werden
 
-#schwellenwertextras
+![Training_SLP](http://racna.lima-city.de/Bilder/Training.PNG)
+Dabei werden alle relevanten Daten über die Eingabemaske auf der rechten Seite eingegeben.
+Nach einem Klick auf den Trainingsbutton kann eine live das Training des Netzes verfolgt werden.
+Mit dem Clearbutton wird das Netz zufällig neu initialisiert.
+
+#Schwellenwertextras
+
+(im Aufbau)
 
 * Lineare Separierbarkeit    
 in diesem ABschnitt wird dargestellt wie Daten klassifiziert bzw. durch Hyperebenen separiert werden können und welche Auswirkungen dies auf die Möglichkeiten eines Schwellwertelementes hat
 
 #slplektionen
 
+(im Aufbau)
+
 #slpübungen
+
+(im Aufbau)
 
 #slpextras
 
-#MLPlektionen
+(im Aufbau)
 
-#RBFlektionen
+#mlplektionen
 
-#SOMlektionen
+(im Aufbau)
 
-#LVQlektionen
+#mlpübungen
+
+(im Aufbau)
+
+#mlpextras
+
+(im Aufbau)
+
+#rbflektionen
+
+(im Aufbau)
+
+#rbfübungen
+
+(im Aufbau)
+
+#somlektionen
+
+(im Aufbau)
+   
+#somübungen
+
+(im Aufbau)
+    
+#somextras
+
+(im Aufbau)
+ 
+#lvqlektionen
+
+(im Aufbau)
+    
+#lvqübungen
+
+(im Aufbau)
