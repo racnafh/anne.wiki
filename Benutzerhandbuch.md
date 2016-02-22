@@ -1,7 +1,7 @@
 # Benutzerhandbuch
 
 1. Hauptmenü    
-1.1 [Menpsteuerung](#menüsteuerung)    
+1.1 [Menüsteuerung](#menüsteuerung)    
 1.2 [Lokalisierung](#lokalisierung)
 2. Schwellenwertelement    
 2.1 [Lektionen](#schwellenwertlektionen)    
