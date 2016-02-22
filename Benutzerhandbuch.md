@@ -28,7 +28,7 @@
 
 #menüsteuerung
 
-![Hauptansicht](https://drive.google.com/open?id=0B-471Bl0w26WdEQ0cXZvQlUtTFU)
+![Hauptansicht](https://drive.google.com/file/d/0B-471Bl0w26WdEQ0cXZvQlUtTFU/view?usp=sharing)
 Das Hauptmenü ist gegliedert in die einzelnen Themenbereiche, aus denen wiederum ein Untermenü ausgewählt werden kann
 
 #lokalisierung
