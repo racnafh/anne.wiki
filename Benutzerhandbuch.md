@@ -1,7 +1,7 @@
 # Benutzerhandbuch
 
 1. Hauptmenü    
-1.1 [Menpsteuerung](#menüsteuerung)
+1.1 [Menpsteuerung](#menüsteuerung)    
 1.2 [Lokalisierung](#lokalisierung)
 2. Schwellenwertelement    
 2.1 [Lektionen](#schwellenwertlektionen)    
@@ -28,7 +28,8 @@
 
 #menüsteuerung
 
-
+![Hauptansicht](https://drive.google.com/open?id=0B-471Bl0w26WdEQ0cXZvQlUtTFU)
+Das Hauptmenü ist gegliedert in die einzelnen Themenbereiche, aus denen wiederum ein Untermenü ausgewählt werden kann
 
 #lokalisierung
 
