@@ -40,11 +40,18 @@ Innerhalb der Menuleiste haben sie, zum jetzigen Zeitpunkt, die Möglichkeit zwi
 #Schwellenwertlektionen
 
 * Schwellenwert    
+![First](http://racna.lima-city.de/Bilder/First.PNG)
 enthält grundlegende Definitionen, sowie geschichtliche Hinweise
+
 * Beispielfunktionen     
+![Second](http://racna.lima-city.de/Bilder/Second.PNG)
 zeigt exemplarische Funktionen und ihre In- und Outputs
+
 * Training    
+![Third](http://racna.lima-city.de/Bilder/Third.PNG)
 im Trainingsbereich wird erklärt was der Fehler einer Funktion ist und wie er zum Trainieren einer beliebigen Fkt. bzw. Schwellwertelementes genutzt werden kann
+desweiteren werden Online- und Batch-Training erklärt
+![Fourth](http://racna.lima-city.de/Bilder/Fourth.PNG)
 
 #Schwellenwertübungen
 
